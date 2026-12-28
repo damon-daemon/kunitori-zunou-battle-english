@@ -1,0 +1,125 @@
+@907:0
+In the late Muromachi age, the
+Onin War threw all the land
+into turmoil, and the Ashikaga
+shogunate's glory faded...
+@907:1
+Everywhere the low toppled the
+high. The strong became
+daimyo, and an age of rival
+warlords began.
+@907:2
+And now, their battle to unite
+the realm begins...
+@907:3
+To win, reach a yield of
+{c08}{v0400} or more{c}.
+Expand faster than the enemy!
+@907:4
+On to the Sengoku Chronicle.
+@907:5
+Turn {v0014}.
+Starting the check.
+@907:6
+You are player {v0014}.
+@907:7
+The power number is {v0014}.
+@907:8
+I am the daimyo.
+@907:9
+You are now ranked {v0014}.
+@907:10
+It is year {v0014}, month {v0024}.
+@907:11
+Yield: {v0014}0,000 koku
+Gold: {v0024}
+@907:12
+The home base is ID {v0014}.
+@907:13
+Officers: {v0014}
+Out on sortie: {v0024}
+@907:14
+Castles: {v0014}
+Horse Ranches: {v0024}
+@907:15
+Gunsmiths: {v0014}
+Ninja Villages: {v0024}
+@907:16
+Towns: {v0014}
+Nanban spaces: {v0024}
+@907:17
+Ports: {v0014}
+Gold Mines: {v0024}
+@907:18
+Temples: {v0014}
+@907:19
+Clear rating: {v0014} points
+@907:20
+Check finished: turn {v0014}
+@907:21
+Kyoto becomes a Road.
+@907:22
+Kyoto becomes a Castle.
+@907:23
+Kyoto becomes a Port.
+@907:24
+Kyoto becomes a Fort.
+@907:25
+Kyoto becomes a Gunsmith.
+@907:26
+Kyoto becomes a Horse Ranch.
+@907:27
+Kyoto becomes a Ninja Village.
+@907:28
+Kyoto becomes a Gold Mine.
+@907:29
+Kyoto becomes a Nanban space.
+@907:30
+Kyoto becomes a Temple.
+@907:31
+Kyoto's size becomes 1.
+@907:32
+Kyoto's size becomes 5.
+@907:33
+Kyoto is a Town again.
+@907:34
+Kyoto now belongs to
+player 1.
+@907:35
+Kyoto now belongs to
+player 2.
+@907:36
+Kyoto now belongs to
+player 3.
+@907:37
+Kyoto now belongs to
+player 4.
+@907:38
+Kyoto becomes Neutral.
+@907:39
+I am on node {v0024}.
+@907:40
+My troop type ID is {v0024}.
+@907:41
+My strength is {v0024}.
+@907:42
+My max strength is {v0024}.
+@907:43
+My class is {v0024}.
+@907:44
+The time limit is 5 minutes.
+@907:45
+Sortie in front of the castle.
+@907:46
+Strength becomes 15.
+@907:47
+Class becomes bronze.
+@907:48
+Class becomes silver.
+@907:49
+Class becomes gold.
+@907:50
+Class to bronze, strength 7.
+@907:51
+The first ordinary officer to
+enter Kyoto joins player 1.

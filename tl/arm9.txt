@@ -1,0 +1,578 @@
+@0210b370
+Error code %d
+@0210b380
+A communication error occurred.
+@0210b788
+Shout
+@0210b78c
+None
+@0210b794
+Link
+@0210b79c
+Spear Wall
+@0210b7a4
+Unlock
+@0210b7ac
+Ambush
+@0210b7b4
+Horse Archery
+@0210b7bc
+None
+@0210b7c4
+Empty Fort
+@0210b7cc
+Cannon
+@0210b7d4
+Disguise
+@0210b7dc
+Unity
+@0210b7e4
+Levy
+@0210b7ec
+Last Stand
+@0210b7f4
+Confuse
+@0210b7fc
+Heal
+@0210b804
+Repairs
+@0210b80c
+Provoke
+@0210b814
+Rearguard
+@0210b81c
+Snipe
+@0210b824
+Mutual Kill
+@0210b82c
+Body Double
+@0210b834
+Volunteers
+@0210b83c
+Flood
+@0210b844
+Fire Bombs
+@0210b84c
+Foresight
+@0210b854
+Pitfall
+@0210b85c
+Negotiate
+@0210b864
+Arson
+@0210b86c
+Instant Fort
+@0210b874
+Triple Volley
+@0210b87c
+Lone Charge
+@0210b884
+Wheel Attack
+@0210b88c
+{c05}Def{c02}:Strength is doubled
+@0210b8a4
+{c03}Atk{c02}:Attack twice in a row
+@0210b8c0
+{c03}Atk{c02}:Attack twice in a row
+@0210b8dc
+{c03}Atk{c02}:Attack twice in a row
+@0210b8f8
+{c03}Atk{c02}:Strength x 1.5
+@0210b914
+{c03}Atk{c02}:Strike first, kill one
+@0210b930
+{c05}Def{c02}:Castle defence +5
+@0210b94c
+{c03}Atk{c02}:Changes enemy attackers
+@0210b968
+{c08}Sp.{c02}:Heals at temples
+@0210b988
+{c03}Atk{c02}:Castle defence to 0
+@0210b9a8
+{c05}Def{c02}:First hit, 2 damage
+@0210b9c8
+{c05}Def{c02}:x2 damage if foe retreats
+@0210b9e8
+{c05}Def{c02}:Cancels the foe's skill
+@0210ba08
+{c05}Def{c02}:If routed, takes one along
+@0210ba28
+{c03}Atk{c02}:Ambush, strength +5 roll
+@0210ba48
+{c05}Def{c02}:Strength +1 at the start
+@0210ba68
+{c05}Def{c02}:Routs one enemy unit
+@0210ba88
+{c03}Atk{c02}:Allies take no counter hits
+@0210baac
+{c05}Def{c02}:If routed, reaches castle
+@0210bad0
+{c03}Atk{c02}:Castle defence -1 for good
+@0210baf4
+{c05}Def{c02}:Cancels attack on castle
+@0210bb18
+{c03}Atk{c02}:+1 per piece moved along
+@0210bb3c
+{c03}Atk{c02}:Always takes empty castles
+@0210bb60
+{c05}Def{c02}:No damage if foe retreats
+@0210bb84
+{c05}Def{c02}:Full recovery if it holds
+@0210bba8
+{c03}Atk{c02}:Earns damage x 5 in gold
+@0210bbcc
+{c03}Atk{c02}:First hit, all enemies -1
+@0210bbf0
+{c05}Def{c02}:Foe retreats if you'd lose
+@0210bc14
+{c03}Atk{c02}:No damage when retreating
+@0210bc38
+{c03}Atk{c02}:Confuses one, strength 0
+@0210bc5c
+{c05}Def{c02}:Units hold on at strength 1
+@0210bc80
+Sun Quan
+@0210bc88
+Cao Cao
+@0210bc90
+Zhou Yu
+@0210bc98
+Gongming
+@0210bca0
+Guan Yu
+@0210bca8
+Wu Yong
+@0210bcb0
+Zifang
+@0210bcb8
+Han Xin
+@0210bcc0
+Yide
+@0210bcc8
+Liu Bei
+@0210bcd0
+Ushiwaka
+@0210bcd8
+Hannibal
+@0210bce0
+Yoritomo
+@0210bce8
+Wukong
+@0210bcf0
+Napoleon
+@0210bcf8
+Raiko
+@0210bd00
+Wujing
+@0210bd08
+Isami
+@0210bd10
+Taigong
+@0210bd18
+Kiyomori
+@0210bd20
+Shihuang
+@0210bd28
+Bajie
+@0210bd30
+Arthur
+@0210bd3c
+Tokimune
+@0210bd48
+Xuanzang
+@0210bd54
+Takauji
+@0210bd60
+Nitta
+@0210bd6c
+Nelson
+@0210bd78
+Jeanne
+@0210bd84
+Kusunoki
+@0210bd90
+Shotoku
+@0210bd9c
+Kongming
+@0210bda8
+Caesar
+@0210bdb4
+Sima Yi
+@0210bdc0
+Ryoma
+@0210bdcc
+Saigo
+@0210bdd8
+Akbar
+@0210bde4
+Katsura
+@0210bdf0
+Genghis
+@0210bdfc
+Takasugi
+@0210be08
+Hijikata
+@0210be14
+Drake
+@0210bfcc
+Press March to continue.
+@0210c6cc
+%s
+@0210c6d8
+Castle
+@0210c6dc
+Town
+@0210c6e0
+Smith
+@0210c6e8
+Ranch
+@0210c6f0
+Temple
+@0210c6f8
+Mine
+@0210c700
+Nanban
+@0210c708
+Port
+@0210c734
+{c05}Cl
+@0210c744
+ 
+@0210c758
+Officer
+@0210c764
+{c05}Type
+@0210c76c
+{c05}Yield
+@0210c778
+Space
+@0210c784
+Left     turns
+@0210c794
+Left     turns
+@0210c97c
+Could not join the game.
+@0210d45c
+%s %s
+@0210d464
+%s
+@0210d46c
+%s
+@0210d63c
+Other
+@0210d644
+MAC address
+@0210d7c4
+Search
+@0210d7ec
+Search
+@0210d7f8
+Name
+@0210d800
+Name
+@0210d808
+Status
+@0210d914
+Back
+@0210d91c
+Join
+@0210d924
+Back
+@0210d92c
+Create
+@0210dadc
+Max fame
+@0210daec
+All officers
+@0210dafc
+Erase Wi-Fi
+@0210db0c
+Lift all limits
+@0210db20
+Clear all scenarios
+@0210db38
+Reset scenarios
+@0210e2cc
+%s
+@0210e2f0
+ 
+@0210e2f4
+Map
+@0210e2fc
+Rules
+@0210e304
+Setup
+@0210e318
+Name
+@0210e320
+Touch the Join Game button
+to join a game, or the
+Create Game button
+to start a new one.
+@0210e394
+Search
+@0210ebc8
+Ranking data will be updated
+after your next battle.
+@0210ec04
+Could not get ranking data.
+It will be fetched the next
+time you play over Wi-Fi.
+@0210ec4c
+Could not get ranking data.
+It will be fetched the next
+time you play over Wi-Fi.
+@0210ec94
+Getting ranking data.
+Please wait.
+@0210eccc
+Ranking data updated.
+@0210ecf0
+Could not get ranking data.
+It will be fetched the next
+time you play over Wi-Fi.
+@0210ed38
+Chamberlain
+@0210ed40
+Consultant
+@0210ed48
+Regent
+@0210ed50
+Table Stwd
+@0210ed58
+No Rank
+@0210ed60
+Min. Centre
+@0210ed68
+Min. Right
+@0210ed70
+War Min.
+@0210ed78
+Min. Left
+@0210ed80
+Water Clerk
+@0210ed88
+Affairs Min.
+@0210ed90
+Head Crafts
+@0210ed98
+Mid Couns.
+@0210eda0
+Stables Dep.
+@0210eda8
+Maj Couns.
+@0210edb0
+Vault Dep.
+@0210edb8
+Stable Chief
+@0210edc0
+Mstr Repairs
+@0210edcc
+Sr. Censor
+@0210edd8
+Chancellor
+@0210ede4
+Could not write the data.
+Turn the power off and
+reinsert the Game Card.
+@0210ee38
+Initialising.
+Do not turn the power off.
+@0210ee60
+Writing data...
+@0210ee7c
+Could not write the data.
+Turn the power off and
+reinsert the Game Card.
+@0210eed0
+Could not read the data.
+Turn the power off and
+reinsert the Game Card.
+@0210ef24
+Could not read the data.
+Turn the power off and
+reinsert the Game Card.
+@0210ef78
+The data is corrupted and
+will be initialised.
+@0210f198
+Not available
+@0210f230
+Left
+@0210f238
+Right
+@0210f240
+Change
+@0210f24c
+Erase
+@0210f260
+Hand
+@0210f268
+User name
+@0210f274
+Save data
+@0210f3e0
+????
+@0210f3ec
+            is
+choosing a daimyo.
+@0210f628
+Trump
+@0210fd0c
+Sort
+@0210fd18
+Organise
+@0210fd20
+%s %s
+@0210fd58
+Tools
+@0210ff60
+%s
+@0211029c
+Max
+@02110294
+%s %s
+@02110578
+Gained
+@02110580
+ fame!
+@02110590
+%s %s
+@02110598
+   Level
+@021105a4
+reached!
+@021105b4
+Name
+@021105bc
+Might
+@021105e4
+Castle
+@021105ec
+Yield
+@021105f4
+Beaten
+@021105fc
+Routed
+@02110b14
+Hira
+@02110b1c
+Sml
+@02110b24
+Kata
+@02110b2c
+Hira
+@02110b34
+ABC
+@02110b44
+Hira
+@02110b4c
+Kata
+@02110b54
+Sml
+@02110b5c
+Kata
+@02110b64
+ABC
+@02110b74
+Hira
+@02110b7c
+Kata
+@02111084
+Enter your user name.
+@02111130
+Delete
+@02111350
+Enter the friend code
+your friend gave you.
+@02111540
+     player(s) found
+@02111558
+Looking for an opponent
+@02111c14
+%s was registered
+as a friend.
+@02111c40
+Remove %s
+from your friends?
+@02111c70
+%s was removed
+from your friends.
+@02111c98
+%4d G %4d W
+@02111ca4
+%4d G %4d W
+@02111cd0
+Join %s's game?
+@02111cec
+Search
+@02111cf4
+--------
+@0212c2bc
+I must decline.
+@0212c2cc
+Understood.
+@0212c2dc
+Please, help me!
+@0212c2f0
+Come! Fight me fairly!
+@0212c304
+You have my thanks.
+@0212c318
+I'll use Trump **6!
+@0212c330
+I'll use Trump **7!
+@0212c348
+I'll use Trump **1!
+@0212c360
+I'll use Trump **2!
+@0212c378
+I'll use Trump **3!
+@0212c390
+I'll use Trump **8!
+@0212c3a8
+Shall we be allies?
+@0212c3c0
+I'll use Trump **4!
+@0212c3d8
+I'll use Trump **5!
+@0212c3f0
+I look forward to this.
+@0212c408
+Let us march west!
+@0212c424
+Let us march south!
+@0212c440
+Let us march north!
+@0212c45c
+Let us march east!
+@0212c478
+Let us attack player 1!
+@0212c494
+Let us attack player 2!
+@0212c4b0
+Let us attack player 3!
+@0212c830
+%s %s
+@0212c850
+%s [%d left]
+@0212c924
+A
+@0212c920
+K
+@0212c910
+S
+@0212c90c
+T
+@0212c904
+N
+@0212c928
+H
+@0212c908
+M
+@0212c914
+Y
+@0212c918
+R
+@0212c91c
+W
